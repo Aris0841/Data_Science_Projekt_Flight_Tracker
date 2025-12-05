@@ -1,0 +1,10 @@
+Grundlegende Informationen zum Projekt und zur korrekten Benutzung
+
+1. vor Code Ausführung alle nötigen python API's installieren (pip install streamlit pandas numpy pydeck airportsdata)
+
+2. Der Code muss mit "streamlit run main.py" gestartet werden
+
+3. Die Datei "flights.csv" muss im Verzeichnis vorliegen
+
+
+
